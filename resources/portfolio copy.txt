@@ -34,7 +34,10 @@ Footer
 
 Hello there!
 
-I am a programmer and game designer based in Chicago, IL. I specialize in C# programming and am most interested in how games collect and use input data in creative ways. I’m most proficient with C# frameworks such as Unity Engine, WPF Applications, and MonoGame. 
+I am a programmer and game designer based in Chicago, IL. I specialize in C# game programming and am most interested in how games collect and use input data in creative ways. I’m most proficient with C# frameworks such as Unity Engine, WPF Applications, and MonoGame. 
+
+
+I am a programmer and game designer based in Chicago, IL. I specialize in C# programming and am most interested in buiding creative and fun game mechanics and systems! I’m most proficient with C# frameworks such as Unity Engine, WPF Applications, and MonoGame. 
 
 I love finding creative ways to use input and collaborating with others to help bring a game project to fruition. I am always striving to be a better programmer and team member by challenging my programming skills with new ideas and learning how to communicate and show up better as a team member. This is evident in my contribution as team lead and programmer to the project Wicked Ruckus, a 2D fighting game with a development team consisting of six people.
 

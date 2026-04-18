@@ -21,19 +21,17 @@
         <header class="main-header"></header>
         
         <main  class="page-content">
-            <div id="about" class="spacer"></div>
+            <div id="landing" class="spacer"></div>
             
             <!-- About Section -->
             <div  class="content-block-two-split">
                 
                 <div class="two-split-1">
-                    <h2>Hello there! </h2>
-                    <p>
-                        Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
-                    </p>
+                    <h1>Hello there! </h1>
+                    <p style="font-size: x-large"> I am <b>Ciarenn Hollis</b>, a programmer and game designer based in Chicago, IL. I specialize in C# programming and am most interested in buiding creative game mechanics and systems!</p>
                 </div>
                 <div class="two-split-2">
-                    <img id="about-img" src="components/graphics/temp-circ.png"/>
+                    <img id="about-img" src="components/graphics/PfpSummer2024.png"/>
                 </div>
             </div>
             
@@ -90,7 +88,7 @@
                     </p>
                     
                     <div class="proj-page-link-btn">
-                        <a  href="" target="_blank">
+                        <a  href="">
                             Read More &gt;&gt;
                         </a>
                     </div>
@@ -118,6 +116,18 @@
             </div>
             <div id="resume-block" class="content=block">
                 <iframe id="resume-display" title="resume" src="https://1drv.ms/b/c/626b16938081fcdf/IQTe-KBjY0uwRK--dEPXDkrzAayBRCgK79rhKZjC-Q9w4ns" ></iframe>
+                <script>
+                    window.onload = function ()
+                    {
+                        setTimeout(showResume, 10000);
+                    }
+                    
+                    const resumeElement = document.querySelector("#resume-display");
+                    function showResume()
+                    {
+                        resumeElement.style.display = "unset";
+                    }
+                </script>
             </div>
             
             <div class="main-page-spacer"></div>
@@ -125,8 +135,51 @@
             <div class="section-header">
                 <h1> Other Skills </h1>
             </div>
+            <div class="content-block-three-split">
+                <div class="three-split"> 
+                    <div class="skill-card">
+                        <a href=""><img class="skill-img" src="components/graphics/Cayenne_TSMats.png"/></a>
+                        <div class="skill-label">
+                            <h4>3D Modeling</h4>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="three-split"> 
+                    <div class="skill-card">
+                        <a href=""><img class="skill-img" src="components/graphics/Cayenne_TSMats.png"/></a>
+                        <div class="skill-label">
+                            <h4>Illustration</h4>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="three-split"> 
+                    <div class="skill-card">
+                        <a href=""><img class="skill-img" src="components/graphics/Cayenne_TSMats.png"/></a>
+                        <div class="skill-label">
+                            <h4>3D Modeling</h4>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <div class="main-page-spacer"></div>
+            
+            <div id="about-me" class="section-header">
+                <h1> More About Me </h1>
+            </div>
             <div class="content-block">
-                
+                <p>
+                    I love finding creative ways to use input and collaborating with others to help bring a game project to fruition. I am always striving to be a better programmer and team member by challenging my programming skills with new ideas and learning how to communicate and show up better as a team member. 
+                </p>
+                <p>
+                    When not buried in a code-base, I can be found 3D modeling characters and props, drawing from life around the city of Chicago, or attending local community events! 
+                </p>
+                <p>
+                    I am currently open for full-time entry-level positions in game programming, software engineering, or quality assurance. I'm available for in-person positions in the Chicagoland area and remote positions within the United States!
+                </p>
             </div>
             
             <div class="main-page-spacer"></div>

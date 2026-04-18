@@ -44,8 +44,8 @@ const projectInfo = [
     teamSize: 1,
     tag: "Design",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
-    projectPageURL:"",
+    displayImage: "components/graphics/TheTemplePSthmnl.png",
+    projectPageURL:"projects/the-temple.html",
     itchURL: ""
 },
 {
@@ -53,7 +53,7 @@ const projectInfo = [
     title: "Burnout Buster",
     role: "Gameplay Programmer",
     quip: "2D rogue-like game!  | |  Oh no! The burnout is setting in! Can you stave off the executive dysfunction demons and get out of the burnout?!",
-    summary: "The Temple is a single-player level made for Quake. Its theming was inspired by a set of greco-roman architecture-style textures. This loose narrative of the enemies and monsters inside defending their temple from the player, who is breaking in and desecrating it, emerged from this greco-roman theming.",
+    summary: "This is a rogue-like PC game where the player has to fight off waves of enemies for as long as they can. The main mechanic of this game is a combat combo system that performs different attack moves based on the combination of buttons that are pressed.",
     software: "MonoGame, Git/Github",
     duration: "4 months",
     teamSize: 1,
@@ -156,14 +156,14 @@ function displayProjInfo(projects) {
                     </p>
                     
                     <div class="proj-page-link-btn">
-                        <a  href="${categoryItems.projectPageURL}" target="_blank">
+                        <a  href="${categoryItems.projectPageURL}">
                             Read More &gt;&gt;
                         </a>
                     </div>
                     
                 </div>
                 <div class="two-split-2">
-                    <img class="proj-img" src="components/graphics/temp-circ.png"/>
+                    <img class="proj-img" src=${categoryItems.displayImage}/>
                     <div class="proj-links">
                         <a class="link-img" href="${categoryItems.itchURL}" target="_blank">
                             <img src="components/graphics/temp-btn.png"/> <!-- TD: ADD ITCH IMG ICON HERE!! -->
