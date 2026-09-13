@@ -14,7 +14,7 @@ const projectInfo = [
     teamSize: 5,
     tag: "Programming",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
+    displayImage: "assets/graphics/cb-cover.png",
     projectPageURL:"crocbash.html",
     itchURL: ""
 },
@@ -29,7 +29,7 @@ const projectInfo = [
     teamSize: 7,
     tag: "Programming",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
+    displayImage: "assets/graphics/WRSS_PSCIf.png",
     projectPageURL:"wicked-ruckus.html",
     itchURL: ""
 },
@@ -53,13 +53,13 @@ const projectInfo = [
     title: "Burnout Buster",
     role: "Gameplay Programmer",
     quip: "2D rogue-like game!  | |  Oh no! The burnout is setting in! Can you stave off the executive dysfunction demons and get out of the burnout?!",
-    summary: "The Temple is a single-player level made for Quake. Its theming was inspired by a set of greco-roman architecture-style textures. This loose narrative of the enemies and monsters inside defending their temple from the player, who is breaking in and desecrating it, emerged from this greco-roman theming.",
+    summary: "This is a rogue-like PC game where the player has to fight off waves of enemies for as long as they can. The main mechanic of this game is a combat combo system that performs different attack moves based on the combination of buttons that are pressed. Pressing the left arrow key once triggers one attack while pressing it twice in a row will do a different one.",
     software: "MonoGame, Git/Github",
     duration: "4 months",
     teamSize: 1,
     tag: "Programming",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
+    displayImage: "assets/graphics/bb-cover.png",
     projectPageURL:"burnout-buster.html",
     itchURL: ""
 },
@@ -74,7 +74,7 @@ const projectInfo = [
     teamSize: 1,
     tag: "Design",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
+    displayImage: "assets/graphics/wn-coverimg.png",
     projectPageURL:"writers-nook.hmtl",
     itchURL: ""
 },
