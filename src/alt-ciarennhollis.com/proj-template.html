@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>TITLE</title>
+        
+        <!-- Src Refs -->
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="display-proj-info.js" defer></script>
+        <script src="display-header-footer.js" defer></script>
+        
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="header-container" class="main-header"></div>
+        
+        <main class="page-content">
+            
+            <div class="spacer"></div>
+            
+            <section id="project-intro" class="proj-section">
+                <div class="two-split">
+                    <div class="two-split-content">
+                        <div class="proj-video">
+                            <video width="100%" height="" autoplay muted loop>
+                                <source src="assets/graphics/video.mp4" type="video/mp4">
+                            </video>
+                            Subtitle
+                        </div>
+                    </div>
+                    <div class="two-split-content">
+                        <div class="proj-title">
+                            <div class="proj-title-text">
+                                <h1>Proj Title</h1>
+                                <h4>Role </h4>
+                            </div>
+
+                            
+                        </div>
+                        <div class="proj-description">
+                            <p>
+                                [Summary]
+                            </p>
+                        </div>
+                        <a class="link-btn" href="INSERT LINK" target="_blank">
+                            <div id="btn-size-adjust" class="default-btn" style="margin-top: 20px">
+                            <div class="spacer" style="height: 7px"></div>
+                            <b>Play Game</b>
+                        </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div>
+                    <div id="duties-content" class="skills-content">
+                        <div class="subtitle-for-colorblocks">
+                            <div class="shape rect subheader-rec">
+                            </div>
+                            <div class="subheader-text">
+                                <h1>Duties</h1>
+                            </div>
+                        </div>
+                        <div id="duties-list" class="two-split">
+                            <ul id="two-split-left" class="skills-list">
+                                <li>Debugged several issues that prevented the previous team from moving forward with development.</li>
+                                <li>Programmed and implemented gameplay mechanics. </li>
+                                <li>Created and communicated development plans via Github to ensure the project was finished by the deadline.</li>
+                            </ul>
+                            <ul class="skills-list">
+                                <li>Created and communicated project tasks based on feedback from playtesters, the Liminal VR team, and peers.</li>
+                                <li>Scheduled and coordinated remote team meetings with the team at Liminal VR.</li>
+                                <li>Implemented art and audio assets created by the team.</li>
+                            </ul>
+                        </div>
+                        <div class="spacer"></div>
+                    </div>
+                    
+                    
+                </div>
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div id="dev-highlights-sh" class="subtitle">
+                    <div class="shape rect subheader-rec">
+                    </div>
+                    <div class="subheader-text">
+                        <h1>Development Hightlights</h1>
+                    </div>
+                </div>
+                <div class="spacer" style="height: 30px"></div>
+                <div class="two-split">
+                    
+                    <div class="two-split-content">
+                        <div><img class="reg-img" src=""/></div>
+                    </div>
+                    <div class="two-split-content">
+                        <h3>Debugging Build Crashes</h3>
+                        <p>
+                            When I was brought on the project, the project would only run in the editor but any builds that were made crashed once the user got past the landing screen. I spent a few weeks going through the code-base and Liminal VR’s documentation to diagnose the issue. 
+                        </p>
+                        <p>
+                            The original code-base utilized Unity’s Scene Management and Tag Management systems. Both of these systems were incompatible with Liminal VR’s code libraries thus causing builds of the project to crash. 
+                        </p>
+                        <p>
+                            To remedy this, I went through the project and rewrote its code-base so that it didn’t use the incompatible Unity systems. Liminal VR had their own Tag Management system that I implemented into the project. The gameplay was redesigned so that it didn’t need to use the Unity’s Scene Management system. Once these changes were made, we were able to deliver a working build to the team at Liminal VR in order to receive feedback on the current state of the project.
+                        </p>
+                    </div>
+                </div>
+                <div class="two-split">
+                    <div class="two-split-content">
+                        <div><img class="reg-img" src=""/></div>
+                    </div>
+                    <div class="two-split-content">
+                        <h3>Final Design and Iteration</h3>
+                        <p>
+                            Once we were able to deliver working builds of the project, we could refine and polish the various aspects of the project in order to create a fun and cohesive experience:
+                        </p>
+                        <ul>
+                            <li>Getting the timing of the gameplay right and slowly increasing the pace of it as the user continued to play; making sure the interactions were satisfying (visually and audio-wise).</li>
+                            <li>Creating and implementing new models and set pieces to replace the place holders and ensure the game scene’s polygon count didn’t exceed our limit.</li>
+                            <li>Creating and implementing new sound effects to make the game feel more immersive.</li>
+                            <li>Creating and implementing new UI assets that fit the experience’s theming.</li>
+                        </ul>
+                        <p>
+                            Throughout this process of polishing the project, we received continued feedback from the Liminal VR team through weekly meetings. Liminal VR decided they were indeed going to accept our project to potentially publish on their Meta Quest storefront and we promptly gathered together the need deliverables for a successful delivery.
+                        </p>
+                    </div>
+                </div>
+                <div class="two-split">
+                    <div class="two-split-content">
+                        <div><img class="reg-img" src=""/></div>
+                    </div>
+                    <div class="two-split-content">
+                        <h3>Header...</h3>
+                        <p>
+                            Details...
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div id="case-study">
+                    
+                    <div class="case-study-content">
+                        <div class="subtitle-for-colorblocks">
+                            <div class="shape rect subheader-rec">
+                            </div>
+                            <div class="subheader-text">
+                                <h1>Case Study</h1>
+                            </div>
+                        </div>
+                        <p class="skills-list">
+                            Case study info
+                        </p>
+                        
+                    <div class="spacer"></div>
+                    </div>
+                    <!--<div class="group pics-72e3288de8a7">
+                      <svg class=pic-circle xmlns="http://www.w3.org/2000/svg">
+
+                        </svg>
+                      
+                      <div class="shape rect pic-rectangle">
+                      </div>
+                    </div>-->
+                    
+                </div>
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section id="gallery-section" class="proj-section">
+                <div id="dev-highlights-sh" class="subtitle">
+                    <div class="shape rect subheader-rec">
+                    </div>
+                    <div class="subheader-text">
+                        <h1>Gallery</h1>
+                    </div>
+                </div>
+                
+                <div class="gallery-block">
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                </div>
+            </div>
+                <div class="spacer"></div>
+            </section>
+        </main>
+        
+        <footer class="main-footer"></footer>
+    </body>
+</html>
