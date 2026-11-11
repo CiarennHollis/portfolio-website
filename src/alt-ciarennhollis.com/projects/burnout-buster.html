@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Burnout Buster</title>
+        
+        <!-- Src Refs -->
+        <link rel="stylesheet" type="text/css" href="../style.css">
+        <script src="../display-proj-info.js" defer></script>
+        <script src="../display-header-footer.js" defer></script>
+        
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="header-container" class="main-header"></div>
+        
+        <main class="page-content">
+            
+            <div class="spacer"></div>
+            
+            <section id="project-intro" class="proj-section">
+                <div class="two-split">
+                    <div class="two-split-content">
+                        <div class="proj-video">
+                            <video width="100%" height="" autoplay muted loop>
+                                <source src="" type="video/mp4">
+                            </video>
+                            SUBTITLE
+                        </div>
+                    </div>
+                    <div class="two-split-content">
+                        <div class="proj-title">
+                            <div class="proj-title-text">
+                                <h1>Burnout Buster</h1>
+                                <h4>Game Programmer</h4>
+                            </div>
+
+                            
+                        </div>
+                        <div class="proj-description">
+                            <p>
+                                This is a rogue-like PC game where the player has to fight off waves of enemies for as long as they can. The main mechanic of this game is a combat combo system that performs different attack moves based on the combination of buttons that are pressed. Pressing the left arrow key once triggers one attack while pressing it twice in a row will do a different one.
+                                <br><br>
+                                Tags: C#, MonoGame, Version Control (GitHub)
+                            </p>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div>
+                    <div id="duties-content" class="skills-content">
+                        <div class="subtitle-for-colorblocks">
+                            <div class="shape rect subheader-rec">
+                            </div>
+                            <div class="subheader-text">
+                                <h1>Duties</h1>
+                            </div>
+                        </div>
+                        <div id="duties-list" class="two-split">
+                            <ul id="two-split-left" class="skills-list">
+                                <li>Created pitch documentation and development plan before commencing development.</li>
+                                <li>Wrote and implemented an input buffer system to facilitate performing combat combinations.</li>
+                                <li>Wrote and implemented a custom collision system.</li>
+                                <li>Utilized GitHub Issues and milestones to manage project goals and tasks.</li>
+                            </ul>
+                            <ul class="skills-list">
+                                <li>Wrote and implemented a game management system to manage the different states of the game as well as Start and End Screens.</li>
+                                <li>Wrote and implemented a custom UI system to allow objects to display the necessary data in the HUD during gameplay (player health, number of enemies remaining, current wave number, etc).</li>
+                                <li>Maintained a running development log detailing the progress made during each work session and the reasoning behind the architectural decisions made.</li>
+                            </ul>
+                        </div>
+                        <div class="spacer"></div>
+                    </div>
+                </div>
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div id="dev-highlights-sh" class="subtitle">
+                    <div class="shape rect subheader-rec">
+                    </div>
+                    <div class="subheader-text">
+                        <h1>Development Hightlights</h1>
+                    </div>
+                </div>
+                <div class="spacer" style="height: 30px"></div>
+                <div class="two-split">
+                    
+                    <div class="two-split-content">
+                        <div><img class="reg-img" src=""/></div>
+                    </div>
+                    <div class="two-split-content">
+                        <h3>Combat Combo System</h3>
+                        <p>
+                            The combat combination system relies on an input buffer that collects and processes the player input. 
+                            <br>
+                            Whenever there is input, the game adds that input to the input buffer. An analyzer then checks that buffer to see if the combination of inputs currently in the buffer corresponds with an attack command. 
+                            <br>
+                            If the inputs do correspond with an attack, the player object will then be triggered to perform that attack.
+                            <br>
+                            The log outputs (shown in white text) in the accompanying video shows the output attack commands.
+                        </p>
+                        
+                    </div>
+                </div>
+                <div class="two-split">
+                    <div class="two-split-content">
+                        <div><img class="reg-img" src=""/></div>
+                    </div>
+                    <div class="two-split-content">
+                        <h3>Custom Collision System</h3>
+                        <p>
+                            Using MonoGame Extended’s collision system as a jumping-off point, I wrote and implemented a collision system that is better suited for this project.
+                            <br>
+                            Since the enemies hone in on the player’s location and are only off-screen if they are disabled (and returned to their object pool), I could use a more simple data structure to house and update all the objects that collision needs to be checked for. This is shown by the red squares around the characters in the accompanying video.
+                            <br>
+                            Writing this custom collision system also allowed me to have collisions pass through the object that is being collided with in order to execute attack logic on that object.
+                            <br>
+                            I was also able to implement hitbox collision as a part of this custom collision system. This is shown by the yellow square around the player character in the accompanying video.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div id="case-study">
+                    
+                    <div class="case-study-content">
+                        <div class="subtitle-for-colorblocks">
+                            <div class="shape rect subheader-rec">
+                            </div>
+                            <div class="subheader-text">
+                                <h1>Case Study</h1>
+                            </div>
+                        </div>
+                        <p class="skills-list">
+                            Case study info
+                        </p>
+                        
+                    <div class="spacer"></div>
+                    </div>
+                    <!--<div class="group pics-72e3288de8a7">
+                      <svg class=pic-circle xmlns="http://www.w3.org/2000/svg">
+
+                        </svg>
+                      
+                      <div class="shape rect pic-rectangle">
+                      </div>
+                    </div>-->
+                    
+                </div>
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section id="gallery-section" class="proj-section">
+                <div id="dev-highlights-sh" class="subtitle">
+                    <div class="shape rect subheader-rec">
+                    </div>
+                    <div class="subheader-text">
+                        <h1>Gallery</h1>
+                    </div>
+                </div>
+                
+                <div class="gallery-block">
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                </div>
+            </div>
+                <div class="spacer"></div>
+            </section>
+        </main>
+        
+        <footer class="main-footer"></footer>
+    </body>
+</html>

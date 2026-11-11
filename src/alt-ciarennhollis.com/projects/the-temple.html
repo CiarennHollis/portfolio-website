@@ -3,12 +3,12 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <title>TITLE</title>
+        <title>The Temple</title>
         
         <!-- Src Refs -->
-        <link rel="stylesheet" type="text/css" href="style.css">
-        <script src="display-proj-info.js" defer></script>
-        <script src="display-header-footer.js" defer></script>
+        <link rel="stylesheet" type="text/css" href="../style.css">
+        <script src="../display-proj-info.js" defer></script>
+        <script src="../display-header-footer.js" defer></script>
         
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,33 +27,31 @@
                     <div class="two-split-content">
                         <div class="proj-video">
                             <video width="100%" height="" autoplay muted loop>
-                                <source src="assets/graphics/video.mp4" type="video/mp4">
+                                <source src="" type="video/mp4">
                             </video>
-                            Subtitle
+                            SUBTITLE
                         </div>
                     </div>
                     <div class="two-split-content">
                         <div class="proj-title">
                             <div class="proj-title-text">
-                                <h1>The Writer's Nook</h1>
-                                <h4>Level Designer</h4>
+                                <h1>The Temple</h1>
+                                <h4>Level Designer </h4>
                             </div>
 
                             
                         </div>
                         <div class="proj-description">
                             <p>
-                                Your roommate, Sam, has rushed off somewhere but without his glasses. He's asked you to find them for him. Search his office for the glasses and just maybe you'll uncover where he was going in such a hurry.
+                                The Temple is a single-player level made for Quake. Its theming was inspired by a set of greco-roman architecture-style textures. This loose narrative of the enemies and monsters inside defending their temple from the player, who is breaking in and desecrating it, emerged from this greco-roman theming. The further into the temple the player fights, the darker the textures and environment become. The chiseled perfection of the Greek god, Poseidon gives way to the more cruel nature of the Minotaur.
+
                                 <br><br>
-                                Tags: 3D, Unreal 5, Level Design, 3D Modelling
+                                Software: TrenchBroom, Quakespasm Spiked, GitHub
+                                <br><br>
+                                Tags: Level Design, First-Person Shooter
                             </p>
                         </div>
-                        <a class="link-btn" href="https://ciarenn-hollis.itch.io/writers-nook" target="_blank">
-                            <div id="btn-size-adjust" class="default-btn" style="margin-top: 20px">
-                            <div class="spacer" style="height: 7px"></div>
-                            <b>Play Game</b>
-                        </div>
-                        </a>
+                        
                     </div>
                 </div>
                 <div class="spacer-section-divide"></div>
@@ -71,13 +69,18 @@
                         </div>
                         <div id="duties-list" class="two-split">
                             <ul id="two-split-left" class="skills-list">
-                                <li>Designed the space and the narrative the environment is meant to convey.</li>
-                                <li>Modeled and Textured all the assets in the scene.</li>
+                                <li>Created documentation noting the design choices of the level: textures, narrative, enemies, and flow.</li>
+                                <li>Created metrics documentation noting player height, the height of enemies, player jump height and distance, player run speed, standard dimensions for the size of rooms, standard dimensions for hallways, etc. </li>
+                                <li>Created Top-down diagrams showing level progression.</li>
+                                <li>Built out grey box models of the level to test overall flow and gameplay.</li>
+                                <li>Conducted playtest sessions and recorded what elements of the level design were fun and which ones were frustrating for the player.</li>
                             </ul>
                             <ul class="skills-list">
-                                <li>Programmed the functionality of the game using Unreal’s Blueprint system.</li>
-                                <li>Created an online shader to highlight the interactable objects.</li>
-                                
+                                <li>Iterated on the level design based on feedback collected during playtest sessions.</li>
+                                <li>Textured and lit the scene to create the desired atmosphere and aesthetic of the level.</li>
+                                <li>Utilized version control using GitHub.</li>
+                                <li>Created publically accessible design documentation using GitHub’s wiki feature.</li>
+                                <li>Publicly released the level on GitHub for others to download and play.</li>
                             </ul>
                         </div>
                         <div class="spacer"></div>
@@ -104,12 +107,27 @@
                         <div><img class="reg-img" src=""/></div>
                     </div>
                     <div class="two-split-content">
-                        <h3>Asset Creation - Modeling, Texturing, and Lighting using Autodesk Maya</h3>
+                        <h3>Initial Top Down Layout</h3>
                         <p>
-                            The aesthetic of this room is heavily inspired by the dark academia aesthetic: vintage and art nouveau furniture, vintage books and papers, and ambient lights. I really wanted to try to replicate that kind of cluttered feel these rooms have that makes them feel lived in. The main hallmarks of this room are the desk and its chair, a small armchair and bookshelf, and a vanity table. Some of the smaller props are books, a desk lamp and floor lamps, stacks of paper and loose-leaf paper, tea and coffee cups, a tea kettle, plants, and an area rug. 
+                            Before starting to build out the level in-engine, I drew out this top-down layout of the game map in order to get a sense of the general flow of the map. Doing this allowed me to work out the overall level progression before spending too much time building the level in-engine. The final iteration of the level, however, did deviate from this layout to make the progression through the level more streamlined. 
+                        </p>
+                        
+                    </div>
+                </div>
+                <div class="two-split">
+                    <div class="two-split-content">
+                        <div><img class="reg-img" src=""/></div>
+                    </div>
+                    <div class="two-split-content">
+                        <h3>Establishing standard metrics</h3>
+                        <p>
+                            In order to make development more streamlined, a standard set of metrics were used throughout the design of the level. 
                         </p>
                         <p>
-                            All the assets present in this level were custom-made using Autodesk Maya. Custom textures were made using Adobe Photoshop. 
+                            Measurements like player height and width, enemy heights, play jump height and distance were noted. Standard room and hallway dimensions where then decided upon based on these measurements.
+                        </p>
+                        <p>
+                            The specific metrics used for this level can be found on the metrics page in the documentation for this project.
                         </p>
                     </div>
                 </div>
@@ -118,26 +136,14 @@
                         <div><img class="reg-img" src=""/></div>
                     </div>
                     <div class="two-split-content">
-                        <h3>Designing the Level Using Established Design Patterns</h3>
+                        <h3>Texturing and Lighting</h3>
+                        <h4>Texturing</h4>
                         <p>
-                            The player is intended to wander through the room and discover the things at their own pace. In light of having this exploratory game play, I pulled design inspiration from Alexander Christopher’s Principles of Design. 
+                            The Theme of this level is a Greco-roman-ish style temple. With the maze in the lower levels of the map, I wanted to gently convey the story of the Minotaur. Some of the modeling done does this, but I wanted to use textures that would enhance this narrative. As the player gets deeper into the temple, the environment turns from this bright white to a dark gritty stone.
                         </p>
+                        <h4>Lighting</h4>
                         <p>
-                            There are three main “centers” (marked in the accompanying image with blue numbers) that draw the player into them. While these centers are relatively contained, they are not separate from each other. They interact with each other and their traits merge. You find tea cups from the tea area in the other space. You find papers from the desk area in the sitting area. And so on. Each area still has its distinct identity but each area/center intermingles with each other making the level as a whole like a space in and of itself rather than 3 separate spaces in a room. It makes this room feel like a space that someone uses rather than just a space designed for a game. 
-                        </p>
-                        <p>
-                            Those centers only stand out as centers because of the lack of furniture in the other spaces of the room. These “voids” or empty spaces provide the environment with the contrast needed for those centers to stand out as such. If there were things in these spaces, the room overall becomes less pleasing and the intention becomes convoluted and chaotic.
-                        </p>
-                    </div>
-                </div>
-                <div class="two-split">
-                    <div class="two-split-content">
-                        <div><img class="reg-img" src=""/></div>
-                    </div>
-                    <div class="two-split-content">
-                        <h3>Incorporating Interior Design Concepts</h3>
-                        <p>
-                            When I designed the space of this level, enrichment was a big aspect of it even if I didn't know that that was what I was doing. There's a lot of complexity to this space that makes it enriching and enjoyable to look at with out being too much. That complexity comes from a lot of the smaller details of the room (the trim on the floor and ceilings, the props around the space, the paintings (all highlighted in the accompanying image)) but there's not so much complexity that it is disorienting. 
+                            I decided to make it nighttime in the outdoor areas of the map. So, I lit those areas according to the direction of the moon in the scene. As the player progresses through the level, the lighting of the indoor areas slowly gets darker. The Labyrinth has more dramatic lighting.
                         </p>
                     </div>
                 </div>

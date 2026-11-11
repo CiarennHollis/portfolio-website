@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Wicked Ruckus</title>
+        
+        <!-- Src Refs -->
+        <link rel="stylesheet" type="text/css" href="../style.css">
+        <script src="../display-proj-info.js" defer></script>
+        <script src="../display-header-footer.js" defer></script>
+        
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="header-container" class="main-header"></div>
+        
+        <main class="page-content">
+            
+            <div class="spacer"></div>
+            
+            <section id="project-intro" class="proj-section">
+                <div class="two-split">
+                    <div class="two-split-content">
+                        <div class="proj-video">
+                            <video width="100%" height="" autoplay muted loop>
+                                <source src="" type="video/mp4">
+                            </video>
+                            SUBTITLE
+                        </div>
+                    </div>
+                    <div class="two-split-content">
+                        <div class="proj-title">
+                            <div class="proj-title-text">
+                                <h1>Wicked Ruckus</h1>
+                                <h4>Game Programmer</h4>
+                            </div>
+
+                            
+                        </div>
+                        <div class="proj-description">
+                            <p>
+                                This is an urban myth-themed 2D fighting game. Two players connect locally, on the same machine, and battle each other to the death or until runs out. This game was created by a small team of one programmer (myself), one designer, three artists, and two audio designers. We drew inspiration from games like the arcade Street Fighter games and Injustice: Gods Among Us. Having presented my VR game Croc Bash at public events (like at Columbia College Chicago’s Persistence Gala) and seeing people really have fun with it, creating a game that people could have fun playing at a public event was also a source of inspiration for me going into this project.
+                                <br><br>
+                                Tags: Unity 2022, C# and Visual Studio 2022, Project Management, Version Control (Git CLI, GitHub)
+                            </p>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div>
+                    <div id="duties-content" class="skills-content">
+                        <div class="subtitle-for-colorblocks">
+                            <div class="shape rect subheader-rec">
+                            </div>
+                            <div class="subheader-text">
+                                <h1>Duties</h1>
+                            </div>
+                        </div>
+                        <div id="duties-list" class="two-split">
+                            <ul id="two-split-left" class="skills-list">
+                                <li>Created and pitched game design document and development team to gauge interest and build a development team.</li>
+                                <li>Adapted the input buffer/combat combination system I wrote for Burnout Buster to work with Unity Engine’s update loop.</li>
+                                <li>Implemented and tweaked that combat system for use as a fighting-game-style combat system.</li>
+                                <li>Wrote and implemented a system that activates and deactivates hitboxes and hurtbox at the appropriate times while an attack is being executed.</li>
+                                <li>Lead weekly stand-up and scrum meetings to review development progress, identify and assign tasks, and ensure team members had the needed resources to do their tasks.</li>
+                                <li>Maintained a clean and scalable code base that allowed the designer on the team to implement and tweak game mechanics as needed.</li>
+                                <li>Communicated and collaborated with team members to generate ideas for attack moves, character art, and environment art.</li>
+                            </ul>
+                            <ul class="skills-list">
+                                <li>Documented and debugged issues that arose during development.</li>
+                                <li>Maintained a running development log of the changes made to the code base and the reasoning behind those design decisions.</li>
+                                <li>Held playtesting sessions to gather outside input and identify logic issues, elements of the game that cause the player unwanted frustration, and aspects that could be tweaked to create a better overall experience.</li>
+                                <li>Implemented art and audio assets created by the team.</li>
+                                <li>Wrote and implemented a management system to manage the various states of the game (start, first half of the round, end of the round, etc) and transition smoothly between them.</li>
+                                <li>Utilized GitHub issues to manage tasks and ensure the project was meeting its development milestones.</li>
+                            </ul>
+                        </div>
+                        <div class="spacer"></div>
+                    </div>
+                    
+                    
+                </div>
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div id="dev-highlights-sh" class="subtitle">
+                    <div class="shape rect subheader-rec">
+                    </div>
+                    <div class="subheader-text">
+                        <h1>Development Hightlights</h1>
+                    </div>
+                </div>
+                <div class="spacer" style="height: 30px"></div>
+                <div class="two-split">
+                    <div class="two-split-content">
+                        <div><img class="reg-img" src=""/></div>
+                    </div>
+                    <div class="two-split-content">
+                        <h3>How the Input Buffer, Combat Combos, and Hit/Hurtboxes Function</h3>
+                        <p>
+                            Details...
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="two-split">
+                    
+                    <div class="two-split-content">
+                        <div><img class="reg-img" src=""/></div>
+                    </div>
+                    <div class="two-split-content">
+                        <h3>Input Buffer Architecture</h3>
+                        <p>
+                            The input buffer system that drives the combat in this game heavily relies on the Command Design Pattern to efficiently translate input data into an attack action based on what the previous input data is, if that data is still relevant.
+                        </p>
+                        <ol>
+                            <li>Command Processor class collects this input data.</li>
+                            <li>The Command Processor converts that piece of input data into a “note” object that also has a timer encapsulated in it.</li>
+                            <li>It then passes that note to its encapsulated Chord Analyzer, which adds it to the input buffer.</li>
+                            <li>Chord Analyzer checks the notes currently in the input buffer to see if they correspond with a valid “chord”, or a combination of inputs that corresponds with a specific action. If the chord is valid, the Chord Analyzer will pass back a new Command (attack action call) to the Command Processor.</li>
+                            <li>The Command Processor will then take the command passed to it from its Chord Analyzer and pass it to the Command Receiver (the player object) in order for that command to be executed.</li>
+                        </ol>
+                    </div>
+                </div>
+                
+                
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section class="proj-section">
+                <div id="case-study">
+                    
+                    <div class="case-study-content">
+                        <div class="subtitle-for-colorblocks">
+                            <div class="shape rect subheader-rec">
+                            </div>
+                            <div class="subheader-text">
+                                <h1>Case Study</h1>
+                            </div>
+                        </div>
+                        <p class="skills-list">
+                            Case study info
+                        </p>
+                        
+                    <div class="spacer"></div>
+                    </div>
+                    <!--<div class="group pics-72e3288de8a7">
+                      <svg class=pic-circle xmlns="http://www.w3.org/2000/svg">
+
+                        </svg>
+                      
+                      <div class="shape rect pic-rectangle">
+                      </div>
+                    </div>-->
+                    
+                </div>
+                
+                <div class="spacer-section-divide"></div>
+            </section>
+            
+            <section id="gallery-section" class="proj-section">
+                <div id="dev-highlights-sh" class="subtitle">
+                    <div class="shape rect subheader-rec">
+                    </div>
+                    <div class="subheader-text">
+                        <h1>Gallery</h1>
+                    </div>
+                </div>
+                
+                <div class="gallery-block">
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                    </div>
+                    <div class="gallery-img">
+                        <img src="../components/graphics/temp-circ.png">
+                </div>
+            </div>
+                <div class="spacer"></div>
+            </section>
+        </main>
+        
+        <footer class="main-footer"></footer>
+    </body>
+</html>
