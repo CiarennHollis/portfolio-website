@@ -1,3 +1,8 @@
+BB links
+ - Collision: https://www.monogameextended.net/docs/features/collision/
+ - command pat: https://gameprogrammingpatterns.com/command.html
+
+
 ## Home
 
 Intro
