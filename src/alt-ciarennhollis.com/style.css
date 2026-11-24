@@ -542,6 +542,12 @@ header, footer {
     text-align: center;
     color: var(--accent-color-2)
 }
+.yt-embed-vid {
+    border-radius: 15px;
+    text-align: center;
+    color: var(--accent-color-2);
+    padding: 1em
+}
 .proj-video video {
     width: 100%;
     border-radius: 15px;
@@ -600,7 +606,21 @@ header, footer {
 }
 .reg-img {
     width: 35rem;
-    height: 25rem;
+    height: auto;
+    background-color: #ececec;
+    border-radius: 15px;
+    margin: 15px;
+}
+.vertical-img {
+    width: 25rem;
+    height: auto;
+    background-color: #ececec;
+    border-radius: 15px;
+    margin: 15px;
+}
+.horizontal-img {
+    width: 30rem;
+    height: auto;
     background-color: #ececec;
     border-radius: 15px;
     margin: 15px;
