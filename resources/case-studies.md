@@ -13,43 +13,14 @@ Successes
 
 Takeaways
 * 
-
-BB
-Challenges
-* 
-
-Successes
-* 
-
-Takeaways
-* 
-
-WN
-Challenges
-* 
-
-Successes
-* 
-
-Takeaways
-* 
-
-TT 
-Challenges
-* 
-
-Successes
-* 
-
-Takeaways
-* 
+ 
 
 WR
 Challenges
 * 
 
 Successes
-* 
+* this project very much tested how well the input buffer system I wrote for Burnoht Buster could be unhooked from its original game engine and plugged into another.
 
 Takeaways
 * 
