@@ -107,9 +107,12 @@
                     <div class="two-split-content">
                         <h3>Initial Top Down Layout</h3>
                         <p>
-                            Before starting to build out the level in-engine, I drew out this top-down layout of the game map in order to get a sense of the general flow of the map. Doing this allowed me to work out the overall level progression before spending too much time building the level in-engine. The final iteration of the level, however, did deviate from this layout to make the progression through the level more streamlined. 
+                            Before starting to build out the level in-engine, I rsearched greco-roman archeteture and gathered references for how temples from that culture were layed out. Using those layouts as a jumping off point, I drew out this top-down layout of the game map in order to get a sense of the general flow of the map. Doing this allowed me to work out the overall level progression before spending too much time building the level in-engine. The final iteration of the level, however, did deviate from this layout in order for the progression through the level to feel more streamlined. 
                         </p>
                         
+                        <p>
+                            More info about this project's design process and development can be found in the <a href="https://github.com/CiarennHollis/TheTemple" target="_blank">Wiki of its Github Repo</a>.
+                        </p>
                     </div>
                 </div>
                 <div class="two-split">
@@ -137,7 +140,7 @@
                         <h3>Texturing and Lighting</h3>
                         <h4>Texturing</h4>
                         <p>
-                            The Theme of this level is a Greco-roman-ish style temple. With the maze in the lower levels of the map, I wanted to gently convey the story of the Minotaur. Some of the modeling done does this, but I wanted to use textures that would enhance this narrative. As the player gets deeper into the temple, the environment turns from this bright white to a dark gritty stone.
+                            The theme of this level is a Greco-roman-ish style temple. With the maze in the lower levels of the map, I wanted to loosely convey the story of the Minotaur. Some of the modeling done does this, but I wanted to use textures that would further enhance this narrative. As the player gets deeper into the temple, the environment turns from this bright white to a dark gritty stone.
                         </p>
                         <h4>Lighting</h4>
                         <p>
@@ -157,12 +160,27 @@
                             <div class="shape rect subheader-rec">
                             </div>
                             <div class="subheader-text">
-                                <h1>Case Study</h1>
+                                <h1>Case Study </h1>
                             </div>
                         </div>
-                        <p class="skills-list">
-                            Case study info
-                        </p>
+                        <div class="boxed-content">
+                            <h3>Challenges</h3>
+                            <p>
+                                The biggest obstacle with this project was seeing what worked and what didn't work in Quake's game engine. On a small scale, this affected things like setting up how the enemies run at the player in the labyrinth and how doors are set up. 
+                            </p>  
+                            <p>
+                                On a larger scale, this affected how the three silver key doors at the center of the Labyrinth and the gameplay around them were set up. Quake doesn't really let the player know when they have used a key and players can't carry multiples of each key. I needed to figure out how to let the player know that they have used the silver key they picked up and that they need to go find another one to open the other doors. I tried a few things that werent just using an on-screen message, but the things I tried still left players confused since they didn't know they no longer had the silver key once they have used it. I ended up putting triggered messages in the doorways of those silver key doors to let the player know the silver key they had was used up. 
+                            </p> 
+                            
+                            <h3>Sucesses</h3>
+                            <p><b>Preproduction/planning:</b> Going into this project with a clear design plan allowed its development to go relatively smooth. Things like the top down map and metrics guide helped streamline building out the level, even if there are some deviations from the original plan.</p>
+                            <p><b>Playtesting:</b> Playtesting at several different stages of development greatly helped in figuring out what in the level design wasn't working for players, like the silver key situation. Having players with a wide variety of experience with Quake and FPS games in general also gave me important information on what parts of the level may not be as intuitive as I initially thought. 
+                            </p>
+                            
+                            <h3>Takeaways</h3>
+                            <p>My two main takeaways from this project are: 1. Taking the time to solidify a concept and plan (whether that be a game design document or something similar), and 2. Having a variety of players playtest a game. Having a plan ahead of time helps keep the project on track with its development timeline and ward off scope bloat; and having a variety of players test your game can help reveal design choices that may disrupt gameplay.
+                            </p>
+                        </div>
                         
                     <div class="spacer"></div>
                     </div>
@@ -190,31 +208,31 @@
                 </div>
                 
                 <div class="gallery-block">
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Temple Entrance">
                         <img src="../assets/graphics/tt-entry.png">
                     </div>
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Temple Baths">
                         <img src="../assets/graphics/tt-baths.png">
                     </div>
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Temple Center">
                         <img src="../assets/graphics/tt-balcview.png">
                     </div>
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Looking in Maze Entrance">
                         <img src="../assets/graphics/tt-dunentry1.png">
                     </div>
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Looking Back at Maze Entrance">
                         <img src="../assets/graphics/tt-dunentry2.png">
                     </div>
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Minotaur Head Statue">
                         <img src="../assets/graphics/tt-min.png">
                     </div>
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Silver Key in Maze">
                         <img src="../assets/graphics/tt-dungkey.png">
                     </div>
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Post End of Level Boss Fight">
                         <img src="../assets/graphics/tt-bossdead.png">
                     </div>
-                    <div class="gallery-img">
+                    <div class="gallery-img" title="Level Exit">
                         <img src="../assets/graphics/tt-viewatend.png">
                     </div>
             </div>

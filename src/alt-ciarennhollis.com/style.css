@@ -490,12 +490,24 @@ header, footer {
     
 }
 .skills-list {
-    padding-right: 2rem;
-    margin-left: 1rem;
+    width: 95%;
+}
+.skills-list li {
+    background-color: rgba(155, 152, 224, 0.2);
+    margin-top: .5em;
+    margin-bottom: 1em;
+    padding: 1em;
+    border-radius: 5px;
+    list-style-type: none;
 }
 .skills-label {
     padding-right: 2rem;
     margin-left: 2rem;
+}
+
+.boxed-content{
+    padding-right: 2em;
+    margin-left: 1.25em;
 }
 #resume-btn {
     position: relative;
