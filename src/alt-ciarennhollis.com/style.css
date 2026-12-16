@@ -616,6 +616,12 @@ header, footer {
     background-color: var(--accent-color-1);
     border-radius: 15px;
 }
+.small-img {
+    width: 95%;
+    background-color: #ececec;
+    border-radius: 15px;
+    margin: 15px;
+}
 .reg-img {
     width: 35rem;
     height: auto;
