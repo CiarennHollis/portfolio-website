@@ -22,7 +22,7 @@ if (document.querySelector(".main-header")) {
     });
 }
 else if (document.querySelector(".index-header")) {
-    readPageComp("../components/header.html").then(content => {
+    readPageComp("components/header.html").then(content => {
         document.querySelector(".index-header").innerHTML = content;
     });
 }
@@ -33,7 +33,7 @@ if (document.querySelector(".main-footer")) {
     });
 }
 else if (document.querySelector(".index-footer")) {
-    readPageComp("../components/footer.html").then(content => {
+    readPageComp("components/footer.html").then(content => {
         document.querySelector(".index-footer").innerHTML = content;
     });
 }
