@@ -14,8 +14,8 @@ const projectInfo = [
     teamSize: 5,
     tag: "Programming",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
-    projectPageURL:"",
+    displayImage: "assets/graphics/cb-cover.png",
+    projectPageURL:"projects/crocbash.html",
     itchURL: ""
 },
 {
@@ -29,8 +29,8 @@ const projectInfo = [
     teamSize: 7,
     tag: "Programming",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
-    projectPageURL:"",
+    displayImage: "assets/graphics/WRSS_PSCIf.png",
+    projectPageURL:"projects/wicked-ruckus.html",
     itchURL: ""
 },
 {
@@ -44,7 +44,7 @@ const projectInfo = [
     teamSize: 1,
     tag: "Design",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/TheTemplePSthmnl.png",
+    displayImage: "assets/graphics/TheTemplePSthmnl.png",
     projectPageURL:"projects/the-temple.html",
     itchURL: ""
 },
@@ -53,14 +53,14 @@ const projectInfo = [
     title: "Burnout Buster",
     role: "Gameplay Programmer",
     quip: "2D rogue-like game!  | |  Oh no! The burnout is setting in! Can you stave off the executive dysfunction demons and get out of the burnout?!",
-    summary: "This is a rogue-like PC game where the player has to fight off waves of enemies for as long as they can. The main mechanic of this game is a combat combo system that performs different attack moves based on the combination of buttons that are pressed.",
+    summary: "This is a rogue-like PC game where the player has to fight off waves of enemies for as long as they can. The main mechanic of this game is a combat combo system that performs different attack moves based on the combination of buttons that are pressed. Pressing the left arrow key once triggers one attack while pressing it twice in a row will do a different one.",
     software: "MonoGame, Git/Github",
     duration: "4 months",
     teamSize: 1,
     tag: "Programming",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
-    projectPageURL:"",
+    displayImage: "assets/graphics/bb-cover.png",
+    projectPageURL:"projects/burnout-buster.html",
     itchURL: ""
 },
 {
@@ -74,10 +74,11 @@ const projectInfo = [
     teamSize: 1,
     tag: "Design",
     iconImage: "components/graphics/temp-circ.png",
-    displayImage: "components/graphics/temp-circ.png",
-    projectPageURL:"",
+    displayImage: "assets/graphics/wn-coverimg.png",
+    projectPageURL:"projects/writers-nook.html",
     itchURL: ""
 },
+    
 ];
 
 // VARS
@@ -129,51 +130,18 @@ function displayProjInfoBasedOnTag(tag) {
 
 function displayProjInfo(projects) {
     let displayData = projects.map(function (categoryItems){
-        return `<div class="content-block-two-split">
-                
-                <div class="two-split-1">
-                    <div class="block-title">
-                        <img class="proj-icon" src="${categoryItems.iconImage}"/> 
-                        <div class="title-text">
-                            <h2>${categoryItems.title}</h2>
-                            <h4>${categoryItems.role}</h4>
-                        </div>
-                    </div>
-                    
-                    <p>
-                        <b>${categoryItems.role}</b>
-                        <br><br>
-                        ${categoryItems.summary}
-                        <br>
-                    </p>
-                    <p>
-                        <br>
-                        <b>Software:</b> ${categoryItems.software} 
-                        <br><br>
-                        <b>Project Length:</b> ${categoryItems.duration} 
-                        <br><br>
-                        <b>Team Size:</b> ${categoryItems.teamSize}
-                    </p>
-                    
-                    <div class="proj-page-link-btn">
-                        <a  href="${categoryItems.projectPageURL}">
-                            Read More &gt;&gt;
-                        </a>
-                    </div>
-                    
-                </div>
-                <div class="two-split-2">
-                    <img class="proj-img" src=${categoryItems.displayImage}/>
-                    <div class="proj-links">
-                        <a class="link-img" href="${categoryItems.itchURL}" target="_blank">
-                            <img src="components/graphics/temp-btn.png"/> <!-- TD: ADD ITCH IMG ICON HERE!! -->
-                        </a>
-                        <a class="link-img" href="" target="_blank">
-                            <img  src="components/graphics/temp-btn.png"/> <!-- TD: ADD STEAM IMG ICON HERE!! -->
-                        </a>
+        return `<div class="project-entry">
+                    <a href="${categoryItems.projectPageURL}">
+                        <figure><img src="${categoryItems.displayImage}"/></figure>
+                    </a>
+                    <div class="proj-display-copy">
+                        <h3>${categoryItems.title}</h3>
+                        <p>
+                            ${categoryItems.summary}
+                        </p>
+                        <p><a href="${categoryItems.projectPageURL}">See More...</a></p>
                     </div>
                 </div>
-            </div>
         `;
     });
     displayData = displayData.join("");
