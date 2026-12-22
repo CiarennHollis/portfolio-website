@@ -21,9 +21,19 @@ if (document.querySelector(".main-header")) {
         document.querySelector(".main-header").innerHTML = content;
     });
 }
+else if (document.querySelector(".index-header")) {
+    readPageComp("../components/header.html").then(content => {
+        document.querySelector(".index-header").innerHTML = content;
+    });
+}
 
 if (document.querySelector(".main-footer")) {
     readPageComp("../components/footer.html").then(content => {
         document.querySelector(".main-footer").innerHTML = content;
+    });
+}
+else if (document.querySelector(".index-footer")) {
+    readPageComp("../components/footer.html").then(content => {
+        document.querySelector(".index-footer").innerHTML = content;
     });
 }

@@ -96,7 +96,7 @@ header, footer {
 #header-container {
     overflow: visible;
 }
-.main-header {
+.main-header, .index-header {
     overflow: visible;
     position: sticky;
     top: 0;
@@ -220,10 +220,10 @@ header, footer {
 }
 
 /* FOOTER */
-.main-footer {
+.main-footer, .index-footer {
     color: var(--accent-color-1);
 }
-.main-footer p {
+.main-footer p, .index-footer p {
     margin-top: 25px;
 }
 #footer-spacer {
